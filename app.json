@@ -21,10 +21,41 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.gowtham235.JarReferee",
+      "permissions": [
+        "SYSTEM_ALERT_WINDOW",
+        "BIND_ACCESSIBILITY_SERVICE",
+        "POST_NOTIFICATIONS",
+        "RECEIVE_BOOT_COMPLETED"
+      ],
+      "intentFilters": [
+        {
+          "action": "android.accessibilityservice.AccessibilityService"
+        }
+      ]
     },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#5F259F",
+          "sounds": []
+        }
+      ],
+      "./plugins/withAccessibilityService.js"
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8079146a-d95c-4823-abd7-9c1e6c0f0132"
+      }
+    },
+    "cli": {
+      "appVersionSource": "remote"
     }
   }
 }

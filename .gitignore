@@ -31,7 +31,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# API keys and config (contains sensitive data)
+config/env.ts
 
 # typescript
 *.tsbuildinfo
