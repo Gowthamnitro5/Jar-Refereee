@@ -36,6 +36,7 @@ yarn-error.*
 
 # API keys and config (contains sensitive data)
 config/env.ts
+services/OpenAIService.ts
 
 # typescript
 *.tsbuildinfo

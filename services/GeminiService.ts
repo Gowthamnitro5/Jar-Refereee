@@ -21,8 +21,9 @@ export interface GeminiResponse {
  * Google Gemini Service for AI-powered chat
  */
 class GeminiService {
-  // Default API key (can be overridden via settings)
-  private defaultApiKey = 'AIzaSyCdeFauGR5i9RDD1xe_QtAdufH84QBkOJ8';
+  // Default API key - should be configured via settings or environment
+  // For production, use environment variables or settings screen
+  private defaultApiKey = '';
   private apiKey: string | null = null;
 
   /**
